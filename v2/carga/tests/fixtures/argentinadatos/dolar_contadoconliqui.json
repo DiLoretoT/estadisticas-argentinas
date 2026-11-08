@@ -1,0 +1,32 @@
+[
+  {
+    "casa": "contadoconliqui",
+    "compra": 1658.6,
+    "venta": 1665.4,
+    "fecha": "2026-10-29"
+  },
+  {
+    "casa": "contadoconliqui",
+    "compra": 1649.8,
+    "venta": 1650.3,
+    "fecha": "2026-10-30"
+  },
+  {
+    "casa": "contadoconliqui",
+    "compra": 1655.3,
+    "venta": 1658.5,
+    "fecha": "2026-10-31"
+  },
+  {
+    "casa": "contadoconliqui",
+    "compra": 1655.3,
+    "venta": 1658.5,
+    "fecha": "2026-11-01"
+  },
+  {
+    "casa": "contadoconliqui",
+    "compra": 1655.3,
+    "venta": 1658.5,
+    "fecha": "2026-11-02"
+  }
+]
